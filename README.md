@@ -10,6 +10,7 @@
 **XX véhicules lore friendly pour FiveM, prêts pour ton serveur RP.**<br>
 Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou ESX.
 
+[![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation)
 [![YouTube](https://img.shields.io/badge/YouTube-%40ma3iich-red?logo=youtube&logoColor=white)](https://www.youtube.com/@ma3iich)
@@ -25,8 +26,56 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
 
 ## 🎬 Aperçus
 
-<!-- TODO video + clips -->
-Vidéo à venir.
+<table>
+  <tr>
+    <th width="50%">🚗 Berlines</th>
+    <th width="50%">🚙 SUV et 4x4</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_BERLINES_FR
+
+</td>
+    <td>
+
+CLIP_SUV_FR
+
+</td>
+  </tr>
+  <tr>
+    <th width="50%">🏎️ Sportives</th>
+    <th width="50%">🚐 Utilitaires</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_SPORTIVES_FR
+
+</td>
+    <td>
+
+CLIP_UTILITAIRES_FR
+
+</td>
+  </tr>
+  <tr>
+    <th width="50%">🏍️ Motos</th>
+    <th width="50%">🚚 Remorques</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_MOTOS_FR
+
+</td>
+    <td>
+
+CLIP_REMORQUES_FR
+
+</td>
+  </tr>
+</table>
 
 ---
 
@@ -115,6 +164,7 @@ Ouvre un ticket sur le [Discord](https://discord.gg/73w9ZanWyv).
 **XX lore-friendly vehicles for FiveM, ready for your RP server.**<br>
 One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 
+[![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation-1)
 [![YouTube](https://img.shields.io/badge/YouTube-%40ma3iich-red?logo=youtube&logoColor=white)](https://www.youtube.com/@ma3iich)
@@ -130,8 +180,56 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 
 ## 🎬 Preview
 
-<!-- TODO video + clips -->
-Video coming soon.
+<table>
+  <tr>
+    <th width="50%">🚗 Sedans</th>
+    <th width="50%">🚙 SUVs and off-road</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_BERLINES_EN
+
+</td>
+    <td>
+
+CLIP_SUV_EN
+
+</td>
+  </tr>
+  <tr>
+    <th width="50%">🏎️ Sports cars</th>
+    <th width="50%">🚐 Vans</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_SPORTIVES_EN
+
+</td>
+    <td>
+
+CLIP_UTILITAIRES_EN
+
+</td>
+  </tr>
+  <tr>
+    <th width="50%">🏍️ Motorcycles</th>
+    <th width="50%">🚚 Trailers</th>
+  </tr>
+  <tr>
+    <td>
+
+CLIP_MOTOS_EN
+
+</td>
+    <td>
+
+CLIP_REMORQUES_EN
+
+</td>
+  </tr>
+</table>
 
 ---
 
