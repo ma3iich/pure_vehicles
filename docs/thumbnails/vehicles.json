@@ -1,0 +1,695 @@
+[
+ {
+  "ordre": 1,
+  "nom": "Coast Guard",
+  "modele": "r6m_coastguard",
+  "categorie": "boats",
+  "image": "r6m_coastguard.jpg"
+ },
+ {
+  "ordre": 2,
+  "nom": "Obey Animus",
+  "modele": "r6m_animus",
+  "categorie": "sedans",
+  "image": "r6m_animus.jpg"
+ },
+ {
+  "ordre": 3,
+  "nom": "Bravado Bogan",
+  "modele": "r6m_bogan",
+  "categorie": "sedans",
+  "image": "r6m_bogan.jpg"
+ },
+ {
+  "ordre": 4,
+  "nom": "Bravado Buffalo '19",
+  "modele": "r6m_buffalo6",
+  "categorie": "sedans",
+  "image": "r6m_buffalo6.jpg"
+ },
+ {
+  "ordre": 5,
+  "nom": "Dinka Chavos XS",
+  "modele": "r6m_chavosxs",
+  "categorie": "sedans",
+  "image": "r6m_chavosxs.jpg"
+ },
+ {
+  "ordre": 6,
+  "nom": "Karin Feroci '98",
+  "modele": "r6m_feroci",
+  "categorie": "sedans",
+  "image": "r6m_feroci.jpg"
+ },
+ {
+  "ordre": 7,
+  "nom": "BF Greta",
+  "modele": "r6m_greta",
+  "categorie": "sedans",
+  "image": "r6m_greta.jpg"
+ },
+ {
+  "ordre": 8,
+  "nom": "Willard Grouse '92",
+  "modele": "r6m_grouse",
+  "categorie": "sedans",
+  "image": "r6m_grouse.jpg"
+ },
+ {
+  "ordre": 9,
+  "nom": "Declasse Impaler '20",
+  "modele": "r6m_meritlx",
+  "categorie": "sedans",
+  "image": "r6m_meritlx.jpg"
+ },
+ {
+  "ordre": 10,
+  "nom": "Vapid Lowline",
+  "modele": "r6m_lowline",
+  "categorie": "sedans",
+  "image": "r6m_lowline.jpg"
+ },
+ {
+  "ordre": 11,
+  "nom": "Schyster PMP 700",
+  "modele": "r6m_pmp700",
+  "categorie": "sedans",
+  "image": "r6m_pmp700.jpg"
+ },
+ {
+  "ordre": 12,
+  "nom": "Benefactor Schafter S",
+  "modele": "r6m_schafters",
+  "categorie": "sedans",
+  "image": "r6m_schafters.jpg"
+ },
+ {
+  "ordre": 13,
+  "nom": "Vapid Stanier G2",
+  "modele": "r6m_stanierg2",
+  "categorie": "sedans",
+  "image": "r6m_stanierg2.jpg"
+ },
+ {
+  "ordre": 14,
+  "nom": "Willard Transient",
+  "modele": "r6m_willard",
+  "categorie": "sedans",
+  "image": "r6m_willard.jpg"
+ },
+ {
+  "ordre": 15,
+  "nom": "Whiffler Bus (damaged)",
+  "modele": "r6m_bus2_dmg",
+  "categorie": "service",
+  "image": "r6m_bus2_dmg.jpg"
+ },
+ {
+  "ordre": 16,
+  "nom": "Whiffler Bus (wrecked)",
+  "modele": "r6m_bus2_frag",
+  "categorie": "service",
+  "image": "r6m_bus2_frag.jpg"
+ },
+ {
+  "ordre": 17,
+  "nom": "Whiffler Bus",
+  "modele": "r6m_bus2",
+  "categorie": "service",
+  "image": "r6m_bus2.jpg"
+ },
+ {
+  "ordre": 18,
+  "nom": "Maibatsu Iota",
+  "modele": "r6m_iota",
+  "categorie": "commercial",
+  "image": "r6m_iota.jpg"
+ },
+ {
+  "ordre": 19,
+  "nom": "JoBuilt MB2-10",
+  "modele": "r6m_mb210",
+  "categorie": "commercial",
+  "image": "r6m_mb210.jpg"
+ },
+ {
+  "ordre": 20,
+  "nom": "B3000 Excavator",
+  "modele": "r6m_digger",
+  "categorie": "industrial",
+  "image": "r6m_digger.jpg"
+ },
+ {
+  "ordre": 21,
+  "nom": "Crane",
+  "modele": "r6m_crane",
+  "categorie": "industrial",
+  "image": "r6m_crane.jpg"
+ },
+ {
+  "ordre": 22,
+  "nom": "Vapid Guardian TX2",
+  "modele": "r6m_guardiantx2",
+  "categorie": "industrial",
+  "image": "r6m_guardiantx2.jpg"
+ },
+ {
+  "ordre": 23,
+  "nom": "Declasse Akane",
+  "modele": "r6m_akane",
+  "categorie": "coupes",
+  "image": "r6m_akane.jpg"
+ },
+ {
+  "ordre": 24,
+  "nom": "Dundreary Arcturus '93",
+  "modele": "r6m_arcturus",
+  "categorie": "coupes",
+  "image": "r6m_arcturus.jpg"
+ },
+ {
+  "ordre": 25,
+  "nom": "Maibatsu Penumbra FF '97",
+  "modele": "r6m_penumbraff",
+  "categorie": "coupes",
+  "image": "r6m_penumbraff.jpg"
+ },
+ {
+  "ordre": 26,
+  "nom": "Benefactor Schutzen",
+  "modele": "r6m_schutzen",
+  "categorie": "coupes",
+  "image": "r6m_schutzen.jpg"
+ },
+ {
+  "ordre": 27,
+  "nom": "Willard Moocher '83",
+  "modele": "r6m_moocher",
+  "categorie": "vans",
+  "image": "r6m_moocher.jpg"
+ },
+ {
+  "ordre": 28,
+  "nom": "Vapid Shifter",
+  "modele": "r6m_shifter",
+  "categorie": "vans",
+  "image": "r6m_shifter.jpg"
+ },
+ {
+  "ordre": 29,
+  "nom": "Vapid Shuttle",
+  "modele": "r6m_shuttle",
+  "categorie": "vans",
+  "image": "r6m_shuttle.jpg"
+ },
+ {
+  "ordre": 30,
+  "nom": "Benefactor Spritz",
+  "modele": "r6m_spritz",
+  "categorie": "vans",
+  "image": "r6m_spritz.jpg"
+ },
+ {
+  "ordre": 31,
+  "nom": "Willard Trotter '95",
+  "modele": "r6m_trotter",
+  "categorie": "vans",
+  "image": "r6m_trotter.jpg"
+ },
+ {
+  "ordre": 32,
+  "nom": "Bravado Youga XL '79",
+  "modele": "r6m_yougaxl",
+  "categorie": "vans",
+  "image": "r6m_yougaxl.jpg"
+ },
+ {
+  "ordre": 33,
+  "nom": "Decker Crake",
+  "modele": "r6m_crake",
+  "categorie": "helicopters",
+  "image": "r6m_crake.jpg"
+ },
+ {
+  "ordre": 34,
+  "nom": "Hauners Brigade",
+  "modele": "r6m_brigade",
+  "categorie": "military",
+  "image": "r6m_brigade.jpg"
+ },
+ {
+  "ordre": 35,
+  "nom": "Hauners Ridgway",
+  "modele": "r6m_ridgway",
+  "categorie": "military",
+  "image": "r6m_ridgway.jpg"
+ },
+ {
+  "ordre": 36,
+  "nom": "Principe Alvino V1",
+  "modele": "r6m_alvinov1",
+  "categorie": "motorcycles",
+  "image": "r6m_alvinov1.jpg"
+ },
+ {
+  "ordre": 37,
+  "nom": "Bravado Aphid",
+  "modele": "r6m_aphid",
+  "categorie": "motorcycles",
+  "image": "r6m_aphid.jpg"
+ },
+ {
+  "ordre": 38,
+  "nom": "Maibatsu Boomazoom",
+  "modele": "r6m_mobilityscooter",
+  "categorie": "motorcycles",
+  "image": "r6m_mobilityscooter.jpg"
+ },
+ {
+  "ordre": 39,
+  "nom": "Western Nightblade",
+  "modele": "r6m_nightblade2",
+  "categorie": "motorcycles",
+  "image": "r6m_nightblade2.jpg"
+ },
+ {
+  "ordre": 40,
+  "nom": "Nagasaki Nimbe",
+  "modele": "r6m_nimbe",
+  "categorie": "motorcycles",
+  "image": "r6m_nimbe.jpg"
+ },
+ {
+  "ordre": 41,
+  "nom": "Pulsebike",
+  "modele": "r6m_pulsebike",
+  "categorie": "motorcycles",
+  "image": "r6m_pulsebike.jpg"
+ },
+ {
+  "ordre": 42,
+  "nom": "Taci Ragno",
+  "modele": "r6m_ragno",
+  "categorie": "motorcycles",
+  "image": "r6m_ragno.jpg"
+ },
+ {
+  "ordre": 43,
+  "nom": "Nagasaki SFB 1000",
+  "modele": "r6m_sfb1000",
+  "categorie": "motorcycles",
+  "image": "r6m_sfb1000.jpg"
+ },
+ {
+  "ordre": 44,
+  "nom": "Western Sovereign 107",
+  "modele": "r6m_sovereign107",
+  "categorie": "motorcycles",
+  "image": "r6m_sovereign107.jpg"
+ },
+ {
+  "ordre": 45,
+  "nom": "Declasse Bobcat 500 '55",
+  "modele": "r6m_declasse500",
+  "categorie": "muscle",
+  "image": "r6m_declasse500.jpg"
+ },
+ {
+  "ordre": 46,
+  "nom": "Vapid Dominator '65",
+  "modele": "r6m_dominatorclassic",
+  "categorie": "muscle",
+  "image": "r6m_dominatorclassic.jpg"
+ },
+ {
+  "ordre": 47,
+  "nom": "Vapid Ganado '70",
+  "modele": "r6m_ganado",
+  "categorie": "muscle",
+  "image": "r6m_ganado.jpg"
+ },
+ {
+  "ordre": 48,
+  "nom": "Classique Stallion '68",
+  "modele": "r6m_stallion",
+  "categorie": "muscle",
+  "image": "r6m_stallion.jpg"
+ },
+ {
+  "ordre": 49,
+  "nom": "Sirius Transgressor '67",
+  "modele": "r6m_transgressor",
+  "categorie": "muscle",
+  "image": "r6m_transgressor.jpg"
+ },
+ {
+  "ordre": 50,
+  "nom": "Interstate Ambulance",
+  "modele": "r6m_ambulance2",
+  "categorie": "emergency",
+  "image": "r6m_ambulance2.jpg"
+ },
+ {
+  "ordre": 51,
+  "nom": "MTL Pumper",
+  "modele": "r6m_firetruk2",
+  "categorie": "emergency",
+  "image": "r6m_firetruk2.jpg"
+ },
+ {
+  "ordre": 52,
+  "nom": "Pfister Comet '88",
+  "modele": "r6m_cometretro",
+  "categorie": "sports",
+  "image": "r6m_cometretro.jpg"
+ },
+ {
+  "ordre": 53,
+  "nom": "Albany DeVanity '59",
+  "modele": "r6m_devanity",
+  "categorie": "sportsclassics",
+  "image": "r6m_devanity.jpg"
+ },
+ {
+  "ordre": 54,
+  "nom": "Reynolds Kit Car",
+  "modele": "r6m_wymankitcar",
+  "categorie": "sportsclassics",
+  "image": "r6m_wymankitcar.jpg"
+ },
+ {
+  "ordre": 55,
+  "nom": "Willard Lasso '90",
+  "modele": "r6m_lasso",
+  "categorie": "sportsclassics",
+  "image": "r6m_lasso.jpg"
+ },
+ {
+  "ordre": 56,
+  "nom": "Declasse Mamba GT '64",
+  "modele": "r6m_mambagt",
+  "categorie": "sportsclassics",
+  "image": "r6m_mambagt.jpg"
+ },
+ {
+  "ordre": 57,
+  "nom": "Declasse Parkland '71",
+  "modele": "r6m_parkland",
+  "categorie": "sportsclassics",
+  "image": "r6m_parkland.jpg"
+ },
+ {
+  "ordre": 58,
+  "nom": "Übermacht Sentinel '85",
+  "modele": "r6m_sentinelclassic2",
+  "categorie": "sportsclassics",
+  "image": "r6m_sentinelclassic2.jpg"
+ },
+ {
+  "ordre": 59,
+  "nom": "Vapid Stanier '55",
+  "modele": "r6m_stanier55",
+  "categorie": "sportsclassics",
+  "image": "r6m_stanier55.jpg"
+ },
+ {
+  "ordre": 60,
+  "nom": "Sirius Sungrazer '61",
+  "modele": "sungrazer61",
+  "categorie": "sportsclassics",
+  "image": "sungrazer61.jpg"
+ },
+ {
+  "ordre": 61,
+  "nom": "Schyster Woodland '85",
+  "modele": "r6m_woodland",
+  "categorie": "sportsclassics",
+  "image": "r6m_woodland.jpg"
+ },
+ {
+  "ordre": 62,
+  "nom": "Pegassi Vitello",
+  "modele": "r6m_vitello",
+  "categorie": "super",
+  "image": "r6m_vitello.jpg"
+ },
+ {
+  "ordre": 63,
+  "nom": "Karin Allander",
+  "modele": "r6m_allander",
+  "categorie": "suvs",
+  "image": "r6m_allander.jpg"
+ },
+ {
+  "ordre": 64,
+  "nom": "Canis Crawler '82",
+  "modele": "r6m_crawler",
+  "categorie": "suvs",
+  "image": "r6m_crawler.jpg"
+ },
+ {
+  "ordre": 65,
+  "nom": "Declasse Granger 3600LX",
+  "modele": "r6m_granger3600lx",
+  "categorie": "suvs",
+  "image": "r6m_granger3600lx.jpg"
+ },
+ {
+  "ordre": 66,
+  "nom": "Bravado Gresley XT",
+  "modele": "r6m_gresleyxt",
+  "categorie": "suvs",
+  "image": "r6m_gresleyxt.jpg"
+ },
+ {
+  "ordre": 67,
+  "nom": "Vapid Montagne",
+  "modele": "r6m_montagne",
+  "categorie": "suvs",
+  "image": "r6m_montagne.jpg"
+ },
+ {
+  "ordre": 68,
+  "nom": "Vapid Montagne XL",
+  "modele": "r6m_montagnexl",
+  "categorie": "suvs",
+  "image": "r6m_montagnexl.jpg"
+ },
+ {
+  "ordre": 69,
+  "nom": "Übermacht Rebla GTS",
+  "modele": "r6m_reblagts",
+  "categorie": "suvs",
+  "image": "r6m_reblagts.jpg"
+ },
+ {
+  "ordre": 70,
+  "nom": "Vapid Riata '70",
+  "modele": "r6m_riataclassic",
+  "categorie": "suvs",
+  "image": "r6m_riataclassic.jpg"
+ },
+ {
+  "ordre": 71,
+  "nom": "BF Bandito '77",
+  "modele": "r6m_bandito",
+  "categorie": "offroad",
+  "image": "r6m_bandito.jpg"
+ },
+ {
+  "ordre": 72,
+  "nom": "Bravado Bison 1800",
+  "modele": "r6m_bison1800",
+  "categorie": "offroad",
+  "image": "r6m_bison1800.jpg"
+ },
+ {
+  "ordre": 73,
+  "nom": "Bravado Bison 3800",
+  "modele": "r6m_bison3800",
+  "categorie": "offroad",
+  "image": "r6m_bison3800.jpg"
+ },
+ {
+  "ordre": 74,
+  "nom": "Bravado Bison 900 '95",
+  "modele": "r6m_bison900",
+  "categorie": "offroad",
+  "image": "r6m_bison900.jpg"
+ },
+ {
+  "ordre": 75,
+  "nom": "Bison 900 '95 Monster",
+  "modele": "r6m_bison4",
+  "categorie": "offroad",
+  "image": "r6m_bison4.jpg"
+ },
+ {
+  "ordre": 76,
+  "nom": "Mer-Can Blast",
+  "modele": "r6m_blast",
+  "categorie": "offroad",
+  "image": "r6m_blast.jpg"
+ },
+ {
+  "ordre": 77,
+  "nom": "Vapid Caracara 4x4",
+  "modele": "r6m_caracara4x4",
+  "categorie": "offroad",
+  "image": "r6m_caracara4x4.jpg"
+ },
+ {
+  "ordre": 78,
+  "nom": "Dominator Buggy '67",
+  "modele": "r6m_dominatorbuggy",
+  "categorie": "offroad",
+  "image": "r6m_dominatorbuggy.jpg"
+ },
+ {
+  "ordre": 79,
+  "nom": "BF Injection '73",
+  "modele": "r6m_bfinjection4",
+  "categorie": "offroad",
+  "image": "r6m_bfinjection4.jpg"
+ },
+ {
+  "ordre": 80,
+  "nom": "Vapid Montagne Pickup",
+  "modele": "r6m_montagnepu",
+  "categorie": "offroad",
+  "image": "r6m_montagnepu.jpg"
+ },
+ {
+  "ordre": 81,
+  "nom": "Declasse Rancher '86",
+  "modele": "r6m_rancher",
+  "categorie": "offroad",
+  "image": "r6m_rancher.jpg"
+ },
+ {
+  "ordre": 82,
+  "nom": "Vapid Reclaimer",
+  "modele": "r6m_reclaimer",
+  "categorie": "offroad",
+  "image": "r6m_reclaimer.jpg"
+ },
+ {
+  "ordre": 83,
+  "nom": "Vapid Reclaimer '70",
+  "modele": "r6m_reclaimerclassic",
+  "categorie": "offroad",
+  "image": "r6m_reclaimerclassic.jpg"
+ },
+ {
+  "ordre": 84,
+  "nom": "Vapid Sandking XL",
+  "modele": "r6m_sandking_4dr",
+  "categorie": "offroad",
+  "image": "r6m_sandking_4dr.jpg"
+ },
+ {
+  "ordre": 85,
+  "nom": "Vapid Sandking XT",
+  "modele": "r6m_sandkingxt",
+  "categorie": "offroad",
+  "image": "r6m_sandkingxt.jpg"
+ },
+ {
+  "ordre": 86,
+  "nom": "Bravado Swamp Blaster",
+  "modele": "r6m_swamp",
+  "categorie": "offroad",
+  "image": "r6m_swamp.jpg"
+ },
+ {
+  "ordre": 87,
+  "nom": "Declasse Walton '81",
+  "modele": "r6m_walton",
+  "categorie": "offroad",
+  "image": "r6m_walton.jpg"
+ },
+ {
+  "ordre": 88,
+  "nom": "Stanley Furrow TC 2350",
+  "modele": "r6m_furrowtc2350",
+  "categorie": "utility",
+  "image": "r6m_furrowtc2350.jpg"
+ },
+ {
+  "ordre": 89,
+  "nom": "Vapid Golfer '32",
+  "modele": "r6m_golfcarthotrod",
+  "categorie": "utility",
+  "image": "r6m_golfcarthotrod.jpg"
+ },
+ {
+  "ordre": 90,
+  "nom": "Muck Spreader",
+  "modele": "r6m_muckspreader",
+  "categorie": "utility",
+  "image": "r6m_muckspreader.jpg"
+ },
+ {
+  "ordre": 91,
+  "nom": "Sprayer",
+  "modele": "r6m_sprayer",
+  "categorie": "utility",
+  "image": "r6m_sprayer.jpg"
+ },
+ {
+  "ordre": 92,
+  "nom": "Spreader",
+  "modele": "r6m_spreader",
+  "categorie": "utility",
+  "image": "r6m_spreader.jpg"
+ },
+ {
+  "ordre": 93,
+  "nom": "HVY TH42 Telehandler",
+  "modele": "r6m_telehandler",
+  "categorie": "utility",
+  "image": "r6m_telehandler.jpg"
+ },
+ {
+  "ordre": 94,
+  "nom": "Voyager",
+  "modele": "r6m_voyager",
+  "categorie": "utility",
+  "image": "r6m_voyager.jpg"
+ },
+ {
+  "ordre": 95,
+  "nom": "Wheelchair",
+  "modele": "r6m_wheelchair",
+  "categorie": "utility",
+  "image": "r6m_wheelchair.jpg"
+ },
+ {
+  "ordre": 96,
+  "nom": "Walter Crusher",
+  "modele": "r6m_crusher",
+  "categorie": "cycles",
+  "image": "r6m_crusher.jpg"
+ },
+ {
+  "ordre": 97,
+  "nom": "Del Perro Erode",
+  "modele": "r6m_erode",
+  "categorie": "cycles",
+  "image": "r6m_erode.jpg"
+ },
+ {
+  "ordre": 98,
+  "nom": "Shift-E Fan-E",
+  "modele": "r6m_eboost",
+  "categorie": "cycles",
+  "image": "r6m_eboost.jpg"
+ },
+ {
+  "ordre": 99,
+  "nom": "Walter Lombike",
+  "modele": "r6m_lombike",
+  "categorie": "cycles",
+  "image": "r6m_lombike.jpg"
+ }
+]
