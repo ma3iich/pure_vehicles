@@ -13,11 +13,24 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation)
+[![YouTube](https://img.shields.io/badge/YouTube-Vid%C3%A9o%20du%20pack-red?logo=youtube&logoColor=white)](https://youtu.be/4c58drVaZRw)
 [![Discord](https://img.shields.io/badge/Discord-Aide-5865F2?logo=discord&logoColor=white)](https://discord.gg/KZrSvWBNwv)
 
-**[⬇️ Télécharger](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🔑 Codes de spawn](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Crédits](CREDITS.md)**
+**[⬇️ Télécharger](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🎬 Vidéo](https://youtu.be/4c58drVaZRw)** &nbsp;·&nbsp; **[🔑 Codes de spawn](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Crédits](CREDITS.md)**
 
 <sub>Fait par <a href="https://github.com/ma3iich">ma3iich</a></sub>
+
+</div>
+
+---
+
+## 🎬 Vidéo du pack
+
+<div align="center">
+
+<a href="https://youtu.be/4c58drVaZRw"><img src="docs/youtube-thumbnail.jpg" alt="Pure Vehicle Pack for FiveM — 99 lore-friendly vehicles with enter & exit animations" width="720"></a>
+
+**[▶ Pure Vehicle Pack for FiveM — regarder sur YouTube](https://youtu.be/4c58drVaZRw)**
 
 </div>
 
@@ -75,6 +88,345 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
 </td>
   </tr>
 </table>
+
+## 📚 Catalogue
+
+<details><summary><b>🚗 Berlines</b> · 13</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_animus.jpg"><img src="docs/thumbnails/r6m_animus.jpg" width="100%"></a><br><sub><b>Obey Animus</b> · <code>r6m_animus</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bogan.jpg"><img src="docs/thumbnails/r6m_bogan.jpg" width="100%"></a><br><sub><b>Bravado Bogan</b> · <code>r6m_bogan</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_buffalo6.jpg"><img src="docs/thumbnails/r6m_buffalo6.jpg" width="100%"></a><br><sub><b>Bravado Buffalo '19</b> · <code>r6m_buffalo6</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_chavosxs.jpg"><img src="docs/thumbnails/r6m_chavosxs.jpg" width="100%"></a><br><sub><b>Dinka Chavos XS</b> · <code>r6m_chavosxs</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_feroci.jpg"><img src="docs/thumbnails/r6m_feroci.jpg" width="100%"></a><br><sub><b>Karin Feroci '98</b> · <code>r6m_feroci</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_greta.jpg"><img src="docs/thumbnails/r6m_greta.jpg" width="100%"></a><br><sub><b>BF Greta</b> · <code>r6m_greta</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_grouse.jpg"><img src="docs/thumbnails/r6m_grouse.jpg" width="100%"></a><br><sub><b>Willard Grouse '92</b> · <code>r6m_grouse</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_meritlx.jpg"><img src="docs/thumbnails/r6m_meritlx.jpg" width="100%"></a><br><sub><b>Declasse Impaler '20</b> · <code>r6m_meritlx</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lowline.jpg"><img src="docs/thumbnails/r6m_lowline.jpg" width="100%"></a><br><sub><b>Vapid Lowline</b> · <code>r6m_lowline</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_pmp700.jpg"><img src="docs/thumbnails/r6m_pmp700.jpg" width="100%"></a><br><sub><b>Schyster PMP 700</b> · <code>r6m_pmp700</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_schafters.jpg"><img src="docs/thumbnails/r6m_schafters.jpg" width="100%"></a><br><sub><b>Benefactor Schafter S</b> · <code>r6m_schafters</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stanierg2.jpg"><img src="docs/thumbnails/r6m_stanierg2.jpg" width="100%"></a><br><sub><b>Vapid Stanier G2</b> · <code>r6m_stanierg2</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_willard.jpg"><img src="docs/thumbnails/r6m_willard.jpg" width="100%"></a><br><sub><b>Willard Transient</b> · <code>r6m_willard</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚘 Coupés</b> · 4</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_akane.jpg"><img src="docs/thumbnails/r6m_akane.jpg" width="100%"></a><br><sub><b>Declasse Akane</b> · <code>r6m_akane</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_arcturus.jpg"><img src="docs/thumbnails/r6m_arcturus.jpg" width="100%"></a><br><sub><b>Dundreary Arcturus '93</b> · <code>r6m_arcturus</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_penumbraff.jpg"><img src="docs/thumbnails/r6m_penumbraff.jpg" width="100%"></a><br><sub><b>Maibatsu Penumbra FF '97</b> · <code>r6m_penumbraff</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_schutzen.jpg"><img src="docs/thumbnails/r6m_schutzen.jpg" width="100%"></a><br><sub><b>Benefactor Schutzen</b> · <code>r6m_schutzen</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏎️ Sportives</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_cometretro.jpg"><img src="docs/thumbnails/r6m_cometretro.jpg" width="100%"></a><br><sub><b>Pfister Comet '88</b> · <code>r6m_cometretro</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏁 Sportives classiques</b> · 9</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_devanity.jpg"><img src="docs/thumbnails/r6m_devanity.jpg" width="100%"></a><br><sub><b>Albany DeVanity '59</b> · <code>r6m_devanity</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_wymankitcar.jpg"><img src="docs/thumbnails/r6m_wymankitcar.jpg" width="100%"></a><br><sub><b>Reynolds Kit Car</b> · <code>r6m_wymankitcar</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lasso.jpg"><img src="docs/thumbnails/r6m_lasso.jpg" width="100%"></a><br><sub><b>Willard Lasso '90</b> · <code>r6m_lasso</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mambagt.jpg"><img src="docs/thumbnails/r6m_mambagt.jpg" width="100%"></a><br><sub><b>Declasse Mamba GT '64</b> · <code>r6m_mambagt</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_parkland.jpg"><img src="docs/thumbnails/r6m_parkland.jpg" width="100%"></a><br><sub><b>Declasse Parkland '71</b> · <code>r6m_parkland</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sentinelclassic2.jpg"><img src="docs/thumbnails/r6m_sentinelclassic2.jpg" width="100%"></a><br><sub><b>Übermacht Sentinel '85</b> · <code>r6m_sentinelclassic2</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stanier55.jpg"><img src="docs/thumbnails/r6m_stanier55.jpg" width="100%"></a><br><sub><b>Vapid Stanier '55</b> · <code>r6m_stanier55</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/sungrazer61.jpg"><img src="docs/thumbnails/sungrazer61.jpg" width="100%"></a><br><sub><b>Sirius Sungrazer '61</b> · <code>sungrazer61</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_woodland.jpg"><img src="docs/thumbnails/r6m_woodland.jpg" width="100%"></a><br><sub><b>Schyster Woodland '85</b> · <code>r6m_woodland</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>⚡ Super</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_vitello.jpg"><img src="docs/thumbnails/r6m_vitello.jpg" width="100%"></a><br><sub><b>Pegassi Vitello</b> · <code>r6m_vitello</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>💪 Muscle</b> · 5</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_declasse500.jpg"><img src="docs/thumbnails/r6m_declasse500.jpg" width="100%"></a><br><sub><b>Declasse Bobcat 500 '55</b> · <code>r6m_declasse500</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_dominatorclassic.jpg"><img src="docs/thumbnails/r6m_dominatorclassic.jpg" width="100%"></a><br><sub><b>Vapid Dominator '65</b> · <code>r6m_dominatorclassic</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ganado.jpg"><img src="docs/thumbnails/r6m_ganado.jpg" width="100%"></a><br><sub><b>Vapid Ganado '70</b> · <code>r6m_ganado</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stallion.jpg"><img src="docs/thumbnails/r6m_stallion.jpg" width="100%"></a><br><sub><b>Classique Stallion '68</b> · <code>r6m_stallion</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_transgressor.jpg"><img src="docs/thumbnails/r6m_transgressor.jpg" width="100%"></a><br><sub><b>Sirius Transgressor '67</b> · <code>r6m_transgressor</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚙 SUV</b> · 8</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_allander.jpg"><img src="docs/thumbnails/r6m_allander.jpg" width="100%"></a><br><sub><b>Karin Allander</b> · <code>r6m_allander</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crawler.jpg"><img src="docs/thumbnails/r6m_crawler.jpg" width="100%"></a><br><sub><b>Canis Crawler '82</b> · <code>r6m_crawler</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_granger3600lx.jpg"><img src="docs/thumbnails/r6m_granger3600lx.jpg" width="100%"></a><br><sub><b>Declasse Granger 3600LX</b> · <code>r6m_granger3600lx</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_gresleyxt.jpg"><img src="docs/thumbnails/r6m_gresleyxt.jpg" width="100%"></a><br><sub><b>Bravado Gresley XT</b> · <code>r6m_gresleyxt</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagne.jpg"><img src="docs/thumbnails/r6m_montagne.jpg" width="100%"></a><br><sub><b>Vapid Montagne</b> · <code>r6m_montagne</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagnexl.jpg"><img src="docs/thumbnails/r6m_montagnexl.jpg" width="100%"></a><br><sub><b>Vapid Montagne XL</b> · <code>r6m_montagnexl</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reblagts.jpg"><img src="docs/thumbnails/r6m_reblagts.jpg" width="100%"></a><br><sub><b>Übermacht Rebla GTS</b> · <code>r6m_reblagts</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_riataclassic.jpg"><img src="docs/thumbnails/r6m_riataclassic.jpg" width="100%"></a><br><sub><b>Vapid Riata '70</b> · <code>r6m_riataclassic</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚜 Tout-terrain</b> · 17</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bandito.jpg"><img src="docs/thumbnails/r6m_bandito.jpg" width="100%"></a><br><sub><b>BF Bandito '77</b> · <code>r6m_bandito</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison1800.jpg"><img src="docs/thumbnails/r6m_bison1800.jpg" width="100%"></a><br><sub><b>Bravado Bison 1800</b> · <code>r6m_bison1800</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison3800.jpg"><img src="docs/thumbnails/r6m_bison3800.jpg" width="100%"></a><br><sub><b>Bravado Bison 3800</b> · <code>r6m_bison3800</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison900.jpg"><img src="docs/thumbnails/r6m_bison900.jpg" width="100%"></a><br><sub><b>Bravado Bison 900 '95</b> · <code>r6m_bison900</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison4.jpg"><img src="docs/thumbnails/r6m_bison4.jpg" width="100%"></a><br><sub><b>Bison 900 '95 Monster</b> · <code>r6m_bison4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_blast.jpg"><img src="docs/thumbnails/r6m_blast.jpg" width="100%"></a><br><sub><b>Mer-Can Blast</b> · <code>r6m_blast</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_caracara4x4.jpg"><img src="docs/thumbnails/r6m_caracara4x4.jpg" width="100%"></a><br><sub><b>Vapid Caracara 4x4</b> · <code>r6m_caracara4x4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_dominatorbuggy.jpg"><img src="docs/thumbnails/r6m_dominatorbuggy.jpg" width="100%"></a><br><sub><b>Dominator Buggy '67</b> · <code>r6m_dominatorbuggy</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bfinjection4.jpg"><img src="docs/thumbnails/r6m_bfinjection4.jpg" width="100%"></a><br><sub><b>BF Injection '73</b> · <code>r6m_bfinjection4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagnepu.jpg"><img src="docs/thumbnails/r6m_montagnepu.jpg" width="100%"></a><br><sub><b>Vapid Montagne Pickup</b> · <code>r6m_montagnepu</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_rancher.jpg"><img src="docs/thumbnails/r6m_rancher.jpg" width="100%"></a><br><sub><b>Declasse Rancher '86</b> · <code>r6m_rancher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reclaimer.jpg"><img src="docs/thumbnails/r6m_reclaimer.jpg" width="100%"></a><br><sub><b>Vapid Reclaimer</b> · <code>r6m_reclaimer</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reclaimerclassic.jpg"><img src="docs/thumbnails/r6m_reclaimerclassic.jpg" width="100%"></a><br><sub><b>Vapid Reclaimer '70</b> · <code>r6m_reclaimerclassic</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sandking_4dr.jpg"><img src="docs/thumbnails/r6m_sandking_4dr.jpg" width="100%"></a><br><sub><b>Vapid Sandking XL</b> · <code>r6m_sandking_4dr</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sandkingxt.jpg"><img src="docs/thumbnails/r6m_sandkingxt.jpg" width="100%"></a><br><sub><b>Vapid Sandking XT</b> · <code>r6m_sandkingxt</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_swamp.jpg"><img src="docs/thumbnails/r6m_swamp.jpg" width="100%"></a><br><sub><b>Bravado Swamp Blaster</b> · <code>r6m_swamp</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_walton.jpg"><img src="docs/thumbnails/r6m_walton.jpg" width="100%"></a><br><sub><b>Declasse Walton '81</b> · <code>r6m_walton</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚐 Utilitaires</b> · 6</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_moocher.jpg"><img src="docs/thumbnails/r6m_moocher.jpg" width="100%"></a><br><sub><b>Willard Moocher '83</b> · <code>r6m_moocher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_shifter.jpg"><img src="docs/thumbnails/r6m_shifter.jpg" width="100%"></a><br><sub><b>Vapid Shifter</b> · <code>r6m_shifter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_shuttle.jpg"><img src="docs/thumbnails/r6m_shuttle.jpg" width="100%"></a><br><sub><b>Vapid Shuttle</b> · <code>r6m_shuttle</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_spritz.jpg"><img src="docs/thumbnails/r6m_spritz.jpg" width="100%"></a><br><sub><b>Benefactor Spritz</b> · <code>r6m_spritz</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_trotter.jpg"><img src="docs/thumbnails/r6m_trotter.jpg" width="100%"></a><br><sub><b>Willard Trotter '95</b> · <code>r6m_trotter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_yougaxl.jpg"><img src="docs/thumbnails/r6m_yougaxl.jpg" width="100%"></a><br><sub><b>Bravado Youga XL '79</b> · <code>r6m_yougaxl</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚛 Commercial</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_iota.jpg"><img src="docs/thumbnails/r6m_iota.jpg" width="100%"></a><br><sub><b>Maibatsu Iota</b> · <code>r6m_iota</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mb210.jpg"><img src="docs/thumbnails/r6m_mb210.jpg" width="100%"></a><br><sub><b>JoBuilt MB2-10</b> · <code>r6m_mb210</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏗️ Industriel</b> · 3</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_digger.jpg"><img src="docs/thumbnails/r6m_digger.jpg" width="100%"></a><br><sub><b>B3000 Excavator</b> · <code>r6m_digger</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crane.jpg"><img src="docs/thumbnails/r6m_crane.jpg" width="100%"></a><br><sub><b>Crane</b> · <code>r6m_crane</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_guardiantx2.jpg"><img src="docs/thumbnails/r6m_guardiantx2.jpg" width="100%"></a><br><sub><b>Vapid Guardian TX2</b> · <code>r6m_guardiantx2</code></sub></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🔧 Agricole</b> · 8</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_furrowtc2350.jpg"><img src="docs/thumbnails/r6m_furrowtc2350.jpg" width="100%"></a><br><sub><b>Stanley Furrow TC 2350</b> · <code>r6m_furrowtc2350</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_golfcarthotrod.jpg"><img src="docs/thumbnails/r6m_golfcarthotrod.jpg" width="100%"></a><br><sub><b>Vapid Golfer '32</b> · <code>r6m_golfcarthotrod</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_muckspreader.jpg"><img src="docs/thumbnails/r6m_muckspreader.jpg" width="100%"></a><br><sub><b>Muck Spreader</b> · <code>r6m_muckspreader</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sprayer.jpg"><img src="docs/thumbnails/r6m_sprayer.jpg" width="100%"></a><br><sub><b>Sprayer</b> · <code>r6m_sprayer</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_spreader.jpg"><img src="docs/thumbnails/r6m_spreader.jpg" width="100%"></a><br><sub><b>Spreader</b> · <code>r6m_spreader</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_telehandler.jpg"><img src="docs/thumbnails/r6m_telehandler.jpg" width="100%"></a><br><sub><b>HVY TH42 Telehandler</b> · <code>r6m_telehandler</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_voyager.jpg"><img src="docs/thumbnails/r6m_voyager.jpg" width="100%"></a><br><sub><b>Voyager</b> · <code>r6m_voyager</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_wheelchair.jpg"><img src="docs/thumbnails/r6m_wheelchair.jpg" width="100%"></a><br><sub><b>Wheelchair</b> · <code>r6m_wheelchair</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚌 Transport</b> · 3</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2_dmg.jpg"><img src="docs/thumbnails/r6m_bus2_dmg.jpg" width="100%"></a><br><sub><b>Whiffler Bus (damaged)</b> · <code>r6m_bus2_dmg</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2_frag.jpg"><img src="docs/thumbnails/r6m_bus2_frag.jpg" width="100%"></a><br><sub><b>Whiffler Bus (wrecked)</b> · <code>r6m_bus2_frag</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2.jpg"><img src="docs/thumbnails/r6m_bus2.jpg" width="100%"></a><br><sub><b>Whiffler Bus</b> · <code>r6m_bus2</code></sub></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚑 Urgences</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ambulance2.jpg"><img src="docs/thumbnails/r6m_ambulance2.jpg" width="100%"></a><br><sub><b>Interstate Ambulance</b> · <code>r6m_ambulance2</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_firetruk2.jpg"><img src="docs/thumbnails/r6m_firetruk2.jpg" width="100%"></a><br><sub><b>MTL Pumper</b> · <code>r6m_firetruk2</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🪖 Militaire</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_brigade.jpg"><img src="docs/thumbnails/r6m_brigade.jpg" width="100%"></a><br><sub><b>Hauners Brigade</b> · <code>r6m_brigade</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ridgway.jpg"><img src="docs/thumbnails/r6m_ridgway.jpg" width="100%"></a><br><sub><b>Hauners Ridgway</b> · <code>r6m_ridgway</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏍️ Motos</b> · 9</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_alvinov1.jpg"><img src="docs/thumbnails/r6m_alvinov1.jpg" width="100%"></a><br><sub><b>Principe Alvino V1</b> · <code>r6m_alvinov1</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_aphid.jpg"><img src="docs/thumbnails/r6m_aphid.jpg" width="100%"></a><br><sub><b>Bravado Aphid</b> · <code>r6m_aphid</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mobilityscooter.jpg"><img src="docs/thumbnails/r6m_mobilityscooter.jpg" width="100%"></a><br><sub><b>Maibatsu Boomazoom</b> · <code>r6m_mobilityscooter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_nightblade2.jpg"><img src="docs/thumbnails/r6m_nightblade2.jpg" width="100%"></a><br><sub><b>Western Nightblade</b> · <code>r6m_nightblade2</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_nimbe.jpg"><img src="docs/thumbnails/r6m_nimbe.jpg" width="100%"></a><br><sub><b>Nagasaki Nimbe</b> · <code>r6m_nimbe</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_pulsebike.jpg"><img src="docs/thumbnails/r6m_pulsebike.jpg" width="100%"></a><br><sub><b>Pulsebike</b> · <code>r6m_pulsebike</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ragno.jpg"><img src="docs/thumbnails/r6m_ragno.jpg" width="100%"></a><br><sub><b>Taci Ragno</b> · <code>r6m_ragno</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sfb1000.jpg"><img src="docs/thumbnails/r6m_sfb1000.jpg" width="100%"></a><br><sub><b>Nagasaki SFB 1000</b> · <code>r6m_sfb1000</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sovereign107.jpg"><img src="docs/thumbnails/r6m_sovereign107.jpg" width="100%"></a><br><sub><b>Western Sovereign 107</b> · <code>r6m_sovereign107</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚲 Vélos</b> · 4</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crusher.jpg"><img src="docs/thumbnails/r6m_crusher.jpg" width="100%"></a><br><sub><b>Walter Crusher</b> · <code>r6m_crusher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_erode.jpg"><img src="docs/thumbnails/r6m_erode.jpg" width="100%"></a><br><sub><b>Del Perro Erode</b> · <code>r6m_erode</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_eboost.jpg"><img src="docs/thumbnails/r6m_eboost.jpg" width="100%"></a><br><sub><b>Shift-E Fan-E</b> · <code>r6m_eboost</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lombike.jpg"><img src="docs/thumbnails/r6m_lombike.jpg" width="100%"></a><br><sub><b>Walter Lombike</b> · <code>r6m_lombike</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚁 Hélicoptères</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crake.jpg"><img src="docs/thumbnails/r6m_crake.jpg" width="100%"></a><br><sub><b>Decker Crake</b> · <code>r6m_crake</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>⛵ Bateaux</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_coastguard.jpg"><img src="docs/thumbnails/r6m_coastguard.jpg" width="100%"></a><br><sub><b>Coast Guard</b> · <code>r6m_coastguard</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
 
 ---
 
@@ -167,11 +519,24 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation-1)
+[![YouTube](https://img.shields.io/badge/YouTube-Pack%20video-red?logo=youtube&logoColor=white)](https://youtu.be/4c58drVaZRw)
 [![Discord](https://img.shields.io/badge/Discord-Support-5865F2?logo=discord&logoColor=white)](https://discord.gg/KZrSvWBNwv)
 
-**[⬇️ Download](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🔑 Spawn codes](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Credits](CREDITS.md)**
+**[⬇️ Download](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🎬 Video](https://youtu.be/4c58drVaZRw)** &nbsp;·&nbsp; **[🔑 Spawn codes](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Credits](CREDITS.md)**
 
 <sub>Made by <a href="https://github.com/ma3iich">ma3iich</a></sub>
+
+</div>
+
+---
+
+## 🎬 Pack video
+
+<div align="center">
+
+<a href="https://youtu.be/4c58drVaZRw"><img src="docs/youtube-thumbnail.jpg" alt="Pure Vehicle Pack for FiveM — 99 lore-friendly vehicles with enter & exit animations" width="720"></a>
+
+**[▶ Pure Vehicle Pack for FiveM — watch on YouTube](https://youtu.be/4c58drVaZRw)**
 
 </div>
 
@@ -229,6 +594,345 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 </td>
   </tr>
 </table>
+
+## 📚 Catalogue
+
+<details><summary><b>🚗 Sedans</b> · 13</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_animus.jpg"><img src="docs/thumbnails/r6m_animus.jpg" width="100%"></a><br><sub><b>Obey Animus</b> · <code>r6m_animus</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bogan.jpg"><img src="docs/thumbnails/r6m_bogan.jpg" width="100%"></a><br><sub><b>Bravado Bogan</b> · <code>r6m_bogan</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_buffalo6.jpg"><img src="docs/thumbnails/r6m_buffalo6.jpg" width="100%"></a><br><sub><b>Bravado Buffalo '19</b> · <code>r6m_buffalo6</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_chavosxs.jpg"><img src="docs/thumbnails/r6m_chavosxs.jpg" width="100%"></a><br><sub><b>Dinka Chavos XS</b> · <code>r6m_chavosxs</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_feroci.jpg"><img src="docs/thumbnails/r6m_feroci.jpg" width="100%"></a><br><sub><b>Karin Feroci '98</b> · <code>r6m_feroci</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_greta.jpg"><img src="docs/thumbnails/r6m_greta.jpg" width="100%"></a><br><sub><b>BF Greta</b> · <code>r6m_greta</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_grouse.jpg"><img src="docs/thumbnails/r6m_grouse.jpg" width="100%"></a><br><sub><b>Willard Grouse '92</b> · <code>r6m_grouse</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_meritlx.jpg"><img src="docs/thumbnails/r6m_meritlx.jpg" width="100%"></a><br><sub><b>Declasse Impaler '20</b> · <code>r6m_meritlx</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lowline.jpg"><img src="docs/thumbnails/r6m_lowline.jpg" width="100%"></a><br><sub><b>Vapid Lowline</b> · <code>r6m_lowline</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_pmp700.jpg"><img src="docs/thumbnails/r6m_pmp700.jpg" width="100%"></a><br><sub><b>Schyster PMP 700</b> · <code>r6m_pmp700</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_schafters.jpg"><img src="docs/thumbnails/r6m_schafters.jpg" width="100%"></a><br><sub><b>Benefactor Schafter S</b> · <code>r6m_schafters</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stanierg2.jpg"><img src="docs/thumbnails/r6m_stanierg2.jpg" width="100%"></a><br><sub><b>Vapid Stanier G2</b> · <code>r6m_stanierg2</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_willard.jpg"><img src="docs/thumbnails/r6m_willard.jpg" width="100%"></a><br><sub><b>Willard Transient</b> · <code>r6m_willard</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚘 Coupes</b> · 4</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_akane.jpg"><img src="docs/thumbnails/r6m_akane.jpg" width="100%"></a><br><sub><b>Declasse Akane</b> · <code>r6m_akane</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_arcturus.jpg"><img src="docs/thumbnails/r6m_arcturus.jpg" width="100%"></a><br><sub><b>Dundreary Arcturus '93</b> · <code>r6m_arcturus</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_penumbraff.jpg"><img src="docs/thumbnails/r6m_penumbraff.jpg" width="100%"></a><br><sub><b>Maibatsu Penumbra FF '97</b> · <code>r6m_penumbraff</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_schutzen.jpg"><img src="docs/thumbnails/r6m_schutzen.jpg" width="100%"></a><br><sub><b>Benefactor Schutzen</b> · <code>r6m_schutzen</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏎️ Sports</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_cometretro.jpg"><img src="docs/thumbnails/r6m_cometretro.jpg" width="100%"></a><br><sub><b>Pfister Comet '88</b> · <code>r6m_cometretro</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏁 Sports classics</b> · 9</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_devanity.jpg"><img src="docs/thumbnails/r6m_devanity.jpg" width="100%"></a><br><sub><b>Albany DeVanity '59</b> · <code>r6m_devanity</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_wymankitcar.jpg"><img src="docs/thumbnails/r6m_wymankitcar.jpg" width="100%"></a><br><sub><b>Reynolds Kit Car</b> · <code>r6m_wymankitcar</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lasso.jpg"><img src="docs/thumbnails/r6m_lasso.jpg" width="100%"></a><br><sub><b>Willard Lasso '90</b> · <code>r6m_lasso</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mambagt.jpg"><img src="docs/thumbnails/r6m_mambagt.jpg" width="100%"></a><br><sub><b>Declasse Mamba GT '64</b> · <code>r6m_mambagt</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_parkland.jpg"><img src="docs/thumbnails/r6m_parkland.jpg" width="100%"></a><br><sub><b>Declasse Parkland '71</b> · <code>r6m_parkland</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sentinelclassic2.jpg"><img src="docs/thumbnails/r6m_sentinelclassic2.jpg" width="100%"></a><br><sub><b>Übermacht Sentinel '85</b> · <code>r6m_sentinelclassic2</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stanier55.jpg"><img src="docs/thumbnails/r6m_stanier55.jpg" width="100%"></a><br><sub><b>Vapid Stanier '55</b> · <code>r6m_stanier55</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/sungrazer61.jpg"><img src="docs/thumbnails/sungrazer61.jpg" width="100%"></a><br><sub><b>Sirius Sungrazer '61</b> · <code>sungrazer61</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_woodland.jpg"><img src="docs/thumbnails/r6m_woodland.jpg" width="100%"></a><br><sub><b>Schyster Woodland '85</b> · <code>r6m_woodland</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>⚡ Super</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_vitello.jpg"><img src="docs/thumbnails/r6m_vitello.jpg" width="100%"></a><br><sub><b>Pegassi Vitello</b> · <code>r6m_vitello</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>💪 Muscle</b> · 5</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_declasse500.jpg"><img src="docs/thumbnails/r6m_declasse500.jpg" width="100%"></a><br><sub><b>Declasse Bobcat 500 '55</b> · <code>r6m_declasse500</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_dominatorclassic.jpg"><img src="docs/thumbnails/r6m_dominatorclassic.jpg" width="100%"></a><br><sub><b>Vapid Dominator '65</b> · <code>r6m_dominatorclassic</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ganado.jpg"><img src="docs/thumbnails/r6m_ganado.jpg" width="100%"></a><br><sub><b>Vapid Ganado '70</b> · <code>r6m_ganado</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_stallion.jpg"><img src="docs/thumbnails/r6m_stallion.jpg" width="100%"></a><br><sub><b>Classique Stallion '68</b> · <code>r6m_stallion</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_transgressor.jpg"><img src="docs/thumbnails/r6m_transgressor.jpg" width="100%"></a><br><sub><b>Sirius Transgressor '67</b> · <code>r6m_transgressor</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚙 SUVs</b> · 8</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_allander.jpg"><img src="docs/thumbnails/r6m_allander.jpg" width="100%"></a><br><sub><b>Karin Allander</b> · <code>r6m_allander</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crawler.jpg"><img src="docs/thumbnails/r6m_crawler.jpg" width="100%"></a><br><sub><b>Canis Crawler '82</b> · <code>r6m_crawler</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_granger3600lx.jpg"><img src="docs/thumbnails/r6m_granger3600lx.jpg" width="100%"></a><br><sub><b>Declasse Granger 3600LX</b> · <code>r6m_granger3600lx</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_gresleyxt.jpg"><img src="docs/thumbnails/r6m_gresleyxt.jpg" width="100%"></a><br><sub><b>Bravado Gresley XT</b> · <code>r6m_gresleyxt</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagne.jpg"><img src="docs/thumbnails/r6m_montagne.jpg" width="100%"></a><br><sub><b>Vapid Montagne</b> · <code>r6m_montagne</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagnexl.jpg"><img src="docs/thumbnails/r6m_montagnexl.jpg" width="100%"></a><br><sub><b>Vapid Montagne XL</b> · <code>r6m_montagnexl</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reblagts.jpg"><img src="docs/thumbnails/r6m_reblagts.jpg" width="100%"></a><br><sub><b>Übermacht Rebla GTS</b> · <code>r6m_reblagts</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_riataclassic.jpg"><img src="docs/thumbnails/r6m_riataclassic.jpg" width="100%"></a><br><sub><b>Vapid Riata '70</b> · <code>r6m_riataclassic</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚜 Off-road</b> · 17</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bandito.jpg"><img src="docs/thumbnails/r6m_bandito.jpg" width="100%"></a><br><sub><b>BF Bandito '77</b> · <code>r6m_bandito</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison1800.jpg"><img src="docs/thumbnails/r6m_bison1800.jpg" width="100%"></a><br><sub><b>Bravado Bison 1800</b> · <code>r6m_bison1800</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison3800.jpg"><img src="docs/thumbnails/r6m_bison3800.jpg" width="100%"></a><br><sub><b>Bravado Bison 3800</b> · <code>r6m_bison3800</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison900.jpg"><img src="docs/thumbnails/r6m_bison900.jpg" width="100%"></a><br><sub><b>Bravado Bison 900 '95</b> · <code>r6m_bison900</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bison4.jpg"><img src="docs/thumbnails/r6m_bison4.jpg" width="100%"></a><br><sub><b>Bison 900 '95 Monster</b> · <code>r6m_bison4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_blast.jpg"><img src="docs/thumbnails/r6m_blast.jpg" width="100%"></a><br><sub><b>Mer-Can Blast</b> · <code>r6m_blast</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_caracara4x4.jpg"><img src="docs/thumbnails/r6m_caracara4x4.jpg" width="100%"></a><br><sub><b>Vapid Caracara 4x4</b> · <code>r6m_caracara4x4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_dominatorbuggy.jpg"><img src="docs/thumbnails/r6m_dominatorbuggy.jpg" width="100%"></a><br><sub><b>Dominator Buggy '67</b> · <code>r6m_dominatorbuggy</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bfinjection4.jpg"><img src="docs/thumbnails/r6m_bfinjection4.jpg" width="100%"></a><br><sub><b>BF Injection '73</b> · <code>r6m_bfinjection4</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_montagnepu.jpg"><img src="docs/thumbnails/r6m_montagnepu.jpg" width="100%"></a><br><sub><b>Vapid Montagne Pickup</b> · <code>r6m_montagnepu</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_rancher.jpg"><img src="docs/thumbnails/r6m_rancher.jpg" width="100%"></a><br><sub><b>Declasse Rancher '86</b> · <code>r6m_rancher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reclaimer.jpg"><img src="docs/thumbnails/r6m_reclaimer.jpg" width="100%"></a><br><sub><b>Vapid Reclaimer</b> · <code>r6m_reclaimer</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_reclaimerclassic.jpg"><img src="docs/thumbnails/r6m_reclaimerclassic.jpg" width="100%"></a><br><sub><b>Vapid Reclaimer '70</b> · <code>r6m_reclaimerclassic</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sandking_4dr.jpg"><img src="docs/thumbnails/r6m_sandking_4dr.jpg" width="100%"></a><br><sub><b>Vapid Sandking XL</b> · <code>r6m_sandking_4dr</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sandkingxt.jpg"><img src="docs/thumbnails/r6m_sandkingxt.jpg" width="100%"></a><br><sub><b>Vapid Sandking XT</b> · <code>r6m_sandkingxt</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_swamp.jpg"><img src="docs/thumbnails/r6m_swamp.jpg" width="100%"></a><br><sub><b>Bravado Swamp Blaster</b> · <code>r6m_swamp</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_walton.jpg"><img src="docs/thumbnails/r6m_walton.jpg" width="100%"></a><br><sub><b>Declasse Walton '81</b> · <code>r6m_walton</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚐 Vans</b> · 6</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_moocher.jpg"><img src="docs/thumbnails/r6m_moocher.jpg" width="100%"></a><br><sub><b>Willard Moocher '83</b> · <code>r6m_moocher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_shifter.jpg"><img src="docs/thumbnails/r6m_shifter.jpg" width="100%"></a><br><sub><b>Vapid Shifter</b> · <code>r6m_shifter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_shuttle.jpg"><img src="docs/thumbnails/r6m_shuttle.jpg" width="100%"></a><br><sub><b>Vapid Shuttle</b> · <code>r6m_shuttle</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_spritz.jpg"><img src="docs/thumbnails/r6m_spritz.jpg" width="100%"></a><br><sub><b>Benefactor Spritz</b> · <code>r6m_spritz</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_trotter.jpg"><img src="docs/thumbnails/r6m_trotter.jpg" width="100%"></a><br><sub><b>Willard Trotter '95</b> · <code>r6m_trotter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_yougaxl.jpg"><img src="docs/thumbnails/r6m_yougaxl.jpg" width="100%"></a><br><sub><b>Bravado Youga XL '79</b> · <code>r6m_yougaxl</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚛 Commercial</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_iota.jpg"><img src="docs/thumbnails/r6m_iota.jpg" width="100%"></a><br><sub><b>Maibatsu Iota</b> · <code>r6m_iota</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mb210.jpg"><img src="docs/thumbnails/r6m_mb210.jpg" width="100%"></a><br><sub><b>JoBuilt MB2-10</b> · <code>r6m_mb210</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏗️ Industrial</b> · 3</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_digger.jpg"><img src="docs/thumbnails/r6m_digger.jpg" width="100%"></a><br><sub><b>B3000 Excavator</b> · <code>r6m_digger</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crane.jpg"><img src="docs/thumbnails/r6m_crane.jpg" width="100%"></a><br><sub><b>Crane</b> · <code>r6m_crane</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_guardiantx2.jpg"><img src="docs/thumbnails/r6m_guardiantx2.jpg" width="100%"></a><br><sub><b>Vapid Guardian TX2</b> · <code>r6m_guardiantx2</code></sub></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🔧 Utility</b> · 8</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_furrowtc2350.jpg"><img src="docs/thumbnails/r6m_furrowtc2350.jpg" width="100%"></a><br><sub><b>Stanley Furrow TC 2350</b> · <code>r6m_furrowtc2350</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_golfcarthotrod.jpg"><img src="docs/thumbnails/r6m_golfcarthotrod.jpg" width="100%"></a><br><sub><b>Vapid Golfer '32</b> · <code>r6m_golfcarthotrod</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_muckspreader.jpg"><img src="docs/thumbnails/r6m_muckspreader.jpg" width="100%"></a><br><sub><b>Muck Spreader</b> · <code>r6m_muckspreader</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sprayer.jpg"><img src="docs/thumbnails/r6m_sprayer.jpg" width="100%"></a><br><sub><b>Sprayer</b> · <code>r6m_sprayer</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_spreader.jpg"><img src="docs/thumbnails/r6m_spreader.jpg" width="100%"></a><br><sub><b>Spreader</b> · <code>r6m_spreader</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_telehandler.jpg"><img src="docs/thumbnails/r6m_telehandler.jpg" width="100%"></a><br><sub><b>HVY TH42 Telehandler</b> · <code>r6m_telehandler</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_voyager.jpg"><img src="docs/thumbnails/r6m_voyager.jpg" width="100%"></a><br><sub><b>Voyager</b> · <code>r6m_voyager</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_wheelchair.jpg"><img src="docs/thumbnails/r6m_wheelchair.jpg" width="100%"></a><br><sub><b>Wheelchair</b> · <code>r6m_wheelchair</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚌 Service</b> · 3</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2_dmg.jpg"><img src="docs/thumbnails/r6m_bus2_dmg.jpg" width="100%"></a><br><sub><b>Whiffler Bus (damaged)</b> · <code>r6m_bus2_dmg</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2_frag.jpg"><img src="docs/thumbnails/r6m_bus2_frag.jpg" width="100%"></a><br><sub><b>Whiffler Bus (wrecked)</b> · <code>r6m_bus2_frag</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_bus2.jpg"><img src="docs/thumbnails/r6m_bus2.jpg" width="100%"></a><br><sub><b>Whiffler Bus</b> · <code>r6m_bus2</code></sub></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚑 Emergency</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ambulance2.jpg"><img src="docs/thumbnails/r6m_ambulance2.jpg" width="100%"></a><br><sub><b>Interstate Ambulance</b> · <code>r6m_ambulance2</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_firetruk2.jpg"><img src="docs/thumbnails/r6m_firetruk2.jpg" width="100%"></a><br><sub><b>MTL Pumper</b> · <code>r6m_firetruk2</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🪖 Military</b> · 2</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_brigade.jpg"><img src="docs/thumbnails/r6m_brigade.jpg" width="100%"></a><br><sub><b>Hauners Brigade</b> · <code>r6m_brigade</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ridgway.jpg"><img src="docs/thumbnails/r6m_ridgway.jpg" width="100%"></a><br><sub><b>Hauners Ridgway</b> · <code>r6m_ridgway</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🏍️ Motorcycles</b> · 9</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_alvinov1.jpg"><img src="docs/thumbnails/r6m_alvinov1.jpg" width="100%"></a><br><sub><b>Principe Alvino V1</b> · <code>r6m_alvinov1</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_aphid.jpg"><img src="docs/thumbnails/r6m_aphid.jpg" width="100%"></a><br><sub><b>Bravado Aphid</b> · <code>r6m_aphid</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_mobilityscooter.jpg"><img src="docs/thumbnails/r6m_mobilityscooter.jpg" width="100%"></a><br><sub><b>Maibatsu Boomazoom</b> · <code>r6m_mobilityscooter</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_nightblade2.jpg"><img src="docs/thumbnails/r6m_nightblade2.jpg" width="100%"></a><br><sub><b>Western Nightblade</b> · <code>r6m_nightblade2</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_nimbe.jpg"><img src="docs/thumbnails/r6m_nimbe.jpg" width="100%"></a><br><sub><b>Nagasaki Nimbe</b> · <code>r6m_nimbe</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_pulsebike.jpg"><img src="docs/thumbnails/r6m_pulsebike.jpg" width="100%"></a><br><sub><b>Pulsebike</b> · <code>r6m_pulsebike</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_ragno.jpg"><img src="docs/thumbnails/r6m_ragno.jpg" width="100%"></a><br><sub><b>Taci Ragno</b> · <code>r6m_ragno</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sfb1000.jpg"><img src="docs/thumbnails/r6m_sfb1000.jpg" width="100%"></a><br><sub><b>Nagasaki SFB 1000</b> · <code>r6m_sfb1000</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_sovereign107.jpg"><img src="docs/thumbnails/r6m_sovereign107.jpg" width="100%"></a><br><sub><b>Western Sovereign 107</b> · <code>r6m_sovereign107</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚲 Cycles</b> · 4</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crusher.jpg"><img src="docs/thumbnails/r6m_crusher.jpg" width="100%"></a><br><sub><b>Walter Crusher</b> · <code>r6m_crusher</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_erode.jpg"><img src="docs/thumbnails/r6m_erode.jpg" width="100%"></a><br><sub><b>Del Perro Erode</b> · <code>r6m_erode</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_eboost.jpg"><img src="docs/thumbnails/r6m_eboost.jpg" width="100%"></a><br><sub><b>Shift-E Fan-E</b> · <code>r6m_eboost</code></sub></td>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_lombike.jpg"><img src="docs/thumbnails/r6m_lombike.jpg" width="100%"></a><br><sub><b>Walter Lombike</b> · <code>r6m_lombike</code></sub></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>🚁 Helicopters</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_crake.jpg"><img src="docs/thumbnails/r6m_crake.jpg" width="100%"></a><br><sub><b>Decker Crake</b> · <code>r6m_crake</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
+
+<details><summary><b>⛵ Boats</b> · 1</summary>
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="docs/thumbnails/r6m_coastguard.jpg"><img src="docs/thumbnails/r6m_coastguard.jpg" width="100%"></a><br><sub><b>Coast Guard</b> · <code>r6m_coastguard</code></sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+</details>
 
 ---
 
