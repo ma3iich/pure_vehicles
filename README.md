@@ -34,12 +34,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/675890f4-4f29-4e51-a509-c5d35f8bb8a4" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/675890f4-4f29-4e51-a509-c5d35f8bb8a4"><img src="docs/preview/sedans.jpg" alt="Berlines — cliquer pour lire" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/b8870e74-f4c7-4412-9bd2-a8837f2ac92c" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/b8870e74-f4c7-4412-9bd2-a8837f2ac92c"><img src="docs/preview/suv-offroad.jpg" alt="SUV et 4x4 — cliquer pour lire" width="100%"></a>
 
 </td>
   </tr>
@@ -50,12 +50,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/be9d491d-e4b0-4b09-a615-49d3fb0dbdd5" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/be9d491d-e4b0-4b09-a615-49d3fb0dbdd5"><img src="docs/preview/sports.jpg" alt="Sportives — cliquer pour lire" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/3c881b53-3653-4a80-bd8f-b65b10668bb0" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/3c881b53-3653-4a80-bd8f-b65b10668bb0"><img src="docs/preview/vans.jpg" alt="Utilitaires — cliquer pour lire" width="100%"></a>
 
 </td>
   </tr>
@@ -66,12 +66,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/003cc1fe-f5fb-495d-88fc-efb85fd9faa2" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/003cc1fe-f5fb-495d-88fc-efb85fd9faa2"><img src="docs/preview/motorcycles.jpg" alt="Motos — cliquer pour lire" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/86a0a5b5-0f66-48f7-a90a-db70ad92af7c" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/86a0a5b5-0f66-48f7-a90a-db70ad92af7c"><img src="docs/preview/trailers.jpg" alt="Remorques — cliquer pour lire" width="100%"></a>
 
 </td>
   </tr>
@@ -189,12 +189,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/675890f4-4f29-4e51-a509-c5d35f8bb8a4" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/675890f4-4f29-4e51-a509-c5d35f8bb8a4"><img src="docs/preview/sedans.jpg" alt="Sedans — click to play" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/b8870e74-f4c7-4412-9bd2-a8837f2ac92c" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/b8870e74-f4c7-4412-9bd2-a8837f2ac92c"><img src="docs/preview/suv-offroad.jpg" alt="SUVs and off-road — click to play" width="100%"></a>
 
 </td>
   </tr>
@@ -205,12 +205,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/be9d491d-e4b0-4b09-a615-49d3fb0dbdd5" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/be9d491d-e4b0-4b09-a615-49d3fb0dbdd5"><img src="docs/preview/sports.jpg" alt="Sports cars — click to play" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/3c881b53-3653-4a80-bd8f-b65b10668bb0" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/3c881b53-3653-4a80-bd8f-b65b10668bb0"><img src="docs/preview/vans.jpg" alt="Vans — click to play" width="100%"></a>
 
 </td>
   </tr>
@@ -221,12 +221,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="https://github.com/user-attachments/assets/003cc1fe-f5fb-495d-88fc-efb85fd9faa2" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/003cc1fe-f5fb-495d-88fc-efb85fd9faa2"><img src="docs/preview/motorcycles.jpg" alt="Motorcycles — click to play" width="100%"></a>
 
 </td>
     <td>
 
-<video src="https://github.com/user-attachments/assets/86a0a5b5-0f66-48f7-a90a-db70ad92af7c" width="100%" controls muted></video>
+<a href="https://github.com/user-attachments/assets/86a0a5b5-0f66-48f7-a90a-db70ad92af7c" ><img src="docs/preview/trailers.jpg" alt="Trailers — click to play" width="100%"></a>
 
 </td>
   </tr>
