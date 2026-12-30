@@ -13,8 +13,7 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation)
-[![YouTube](https://img.shields.io/badge/YouTube-%40ma3iich-red?logo=youtube&logoColor=white)](https://www.youtube.com/@ma3iich)
-[![Discord](https://img.shields.io/badge/Discord-Aide-5865F2?logo=discord&logoColor=white)](https://discord.gg/73w9ZanWyv)
+[![Discord](https://img.shields.io/badge/Discord-Aide-5865F2?logo=discord&logoColor=white)](https://discord.gg/KZrSvWBNwv)
 
 **[⬇️ Télécharger](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🔑 Codes de spawn](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Crédits](CREDITS.md)**
 
@@ -143,7 +142,7 @@ Oui : supprime les dossiers de véhicules que tu ne veux pas, garde toujours le 
 Tout est écrit dans [CREDITS.md](CREDITS.md).
 
 **Un bug ?**<br>
-Ouvre un ticket sur le [Discord](https://discord.gg/73w9ZanWyv).
+Ouvre un ticket sur le [Discord](https://discord.gg/KZrSvWBNwv).
 
 ---
 
@@ -168,8 +167,7 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
 [![FiveM](https://img.shields.io/badge/FiveM-resource-F26722?logo=fivem&logoColor=white)](https://fivem.net)
 [![Framework](https://img.shields.io/badge/framework-standalone%20%7C%20QBCore%20%7C%20Qbox%20%7C%20ESX-6e7681)](#-installation-1)
-[![YouTube](https://img.shields.io/badge/YouTube-%40ma3iich-red?logo=youtube&logoColor=white)](https://www.youtube.com/@ma3iich)
-[![Discord](https://img.shields.io/badge/Discord-Support-5865F2?logo=discord&logoColor=white)](https://discord.gg/73w9ZanWyv)
+[![Discord](https://img.shields.io/badge/Discord-Support-5865F2?logo=discord&logoColor=white)](https://discord.gg/KZrSvWBNwv)
 
 **[⬇️ Download](https://github.com/ma3iich/pure_vehicles/releases/latest)** &nbsp;·&nbsp; **[🔑 Spawn codes](docs/SPAWN-CODES.md)** &nbsp;·&nbsp; **[📄 Credits](CREDITS.md)**
 
@@ -298,7 +296,7 @@ Yes: delete the vehicle folders you do not want, always keep the `r6m_vehicles` 
 Everything is listed in [CREDITS.md](CREDITS.md).
 
 **Found a bug?**<br>
-Open a ticket on [Discord](https://discord.gg/73w9ZanWyv).
+Open a ticket on [Discord](https://discord.gg/KZrSvWBNwv).
 
 ---
 
