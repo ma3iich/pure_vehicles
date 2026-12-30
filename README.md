@@ -7,7 +7,7 @@
 
 <img src="docs/banner.png" alt="Pure Vehicles" width="100%">
 
-**XX véhicules lore friendly pour FiveM, prêts pour ton serveur RP.**<br>
+**99 véhicules lore friendly pour FiveM, prêts pour ton serveur RP.**<br>
 Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou ESX.
 
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
@@ -84,7 +84,7 @@ CLIP_REMORQUES_FR
 <!-- TODO: keep only what was tested in game with THIS pack -->
 <table>
   <tr>
-    <td width="50%">🚗 <b>XX véhicules</b><br><sub>Classés par catégorie, avec leur code de spawn.</sub></td>
+    <td width="50%">🚗 <b>99 véhicules</b><br><sub>Classés par catégorie, avec leur code de spawn.</sub></td>
     <td width="50%">🚪 <b>Portes, capots, coffres</b><br><sub>Les ouvrants s'ouvrent, y compris les hayons.</sub></td>
   </tr>
   <tr>
@@ -110,18 +110,19 @@ CLIP_REMORQUES_FR
 
 ## 📦 Installation
 
-1. Télécharge la [dernière version](https://github.com/ma3iich/pure_vehicles/releases/latest) et mets le dossier `pure_vehicles` dans tes `resources`.
-2. Dans `server.cfg`, **après** ton framework :
+1. Télécharge `r6m-vehicles-1.5.zip` depuis la [dernière version](https://github.com/ma3iich/pure_vehicles/releases/latest) et mets le dossier `[r6m-vehicles]` dans tes `resources` (garde les crochets).
+2. Dans `server.cfg`, tout à la fin :
    ```cfg
-   ensure pure_vehicles
+   exec @r6m_vehicles/start.cfg
+   sv_enforceGameBuild 3570
    ```
-3. Redémarre le serveur, puis essaie un code de la [liste](docs/SPAWN-CODES.md).
+3. Redémarre le serveur **deux fois** (le 1er redémarrage ajoute les véhicules à ton framework), puis essaie `/car r6m_akane` ou un autre code de la [liste](docs/SPAWN-CODES.md).
 
 ---
 
 ## ⚙️ Configuration
 
-Réglages à décrire ici, un par un, avec la ligne exacte de `config.lua`.
+Ouvre `r6m_vehicles/config.lua` pour changer les noms, prix et catégories, puis redémarre le serveur.
 
 ---
 
@@ -129,14 +130,14 @@ Réglages à décrire ici, un par un, avec la ligne exacte de `config.lua`.
 
 | Catégorie | Véhicules | Mo |
 | --- | --- | --- |
-| XX | XX | XX |
+| 19 catégories / 19 categories | 99 | ~1100 |
 
 ---
 
 ## ❓ FAQ
 
 **Je peux prendre seulement quelques véhicules ?**<br>
-Oui, un zip par catégorie est prévu dans les versions.
+Oui : supprime les dossiers de véhicules que tu ne veux pas, garde toujours le dossier `r6m_vehicles`.
 
 **D'où viennent les modèles ?**<br>
 Tout est écrit dans [CREDITS.md](CREDITS.md).
@@ -148,7 +149,7 @@ Ouvre un ticket sur le [Discord](https://discord.gg/73w9ZanWyv).
 
 ## 📄 Licence
 
-À choisir selon les droits sur chaque modèle. Voir [CREDITS.md](CREDITS.md).
+Partage, modification et usage libres (même commercial) tant que **ma3iich** est mentionné dans les crédits. Voir [LICENSE](LICENSE) et [CREDITS.md](CREDITS.md).
 
 </details>
 
@@ -161,7 +162,7 @@ Ouvre un ticket sur le [Discord](https://discord.gg/73w9ZanWyv).
 
 <img src="docs/banner.png" alt="Pure Vehicles" width="100%">
 
-**XX lore-friendly vehicles for FiveM, ready for your RP server.**<br>
+**99 lore-friendly vehicles for FiveM, ready for your RP server.**<br>
 One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
 
 [![Version](https://img.shields.io/badge/version-V1-2ea44f)](https://github.com/ma3iich/pure_vehicles/releases)
@@ -238,7 +239,7 @@ CLIP_REMORQUES_EN
 <!-- TODO: keep only what was tested in game with THIS pack -->
 <table>
   <tr>
-    <td width="50%">🚗 <b>XX vehicles</b><br><sub>Sorted by category, each with its spawn code.</sub></td>
+    <td width="50%">🚗 <b>99 vehicles</b><br><sub>Sorted by category, each with its spawn code.</sub></td>
     <td width="50%">🚪 <b>Doors, hoods, trunks</b><br><sub>They open, tailgates included.</sub></td>
   </tr>
   <tr>
@@ -264,18 +265,19 @@ CLIP_REMORQUES_EN
 
 ## 📦 Installation
 
-1. Download the [latest release](https://github.com/ma3iich/pure_vehicles/releases/latest) and put the `pure_vehicles` folder in your `resources`.
-2. In `server.cfg`, **after** your framework:
+1. Download `r6m-vehicles-1.5.zip` from the [latest release](https://github.com/ma3iich/pure_vehicles/releases/latest) and put the `[r6m-vehicles]` folder into your `resources` (keep the brackets).
+2. In `server.cfg`, at the very end:
    ```cfg
-   ensure pure_vehicles
+   exec @r6m_vehicles/start.cfg
+   sv_enforceGameBuild 3570
    ```
-3. Restart the server, then try a code from the [list](docs/SPAWN-CODES.md).
+3. Restart the server **twice** (the 1st restart adds the vehicles to your framework), then try `/car r6m_akane` or another code from the [list](docs/SPAWN-CODES.md).
 
 ---
 
 ## ⚙️ Configuration
 
-Settings to describe here, one by one, with the exact `config.lua` line.
+Open `r6m_vehicles/config.lua` to change names, prices and categories, then restart the server.
 
 ---
 
@@ -283,14 +285,14 @@ Settings to describe here, one by one, with the exact `config.lua` line.
 
 | Category | Vehicles | MB |
 | --- | --- | --- |
-| XX | XX | XX |
+| 19 catégories / 19 categories | 99 | ~1100 |
 
 ---
 
 ## ❓ FAQ
 
 **Can I use only a few vehicles?**<br>
-Yes, one zip per category is planned in the releases.
+Yes: delete the vehicle folders you do not want, always keep the `r6m_vehicles` folder.
 
 **Where do the models come from?**<br>
 Everything is listed in [CREDITS.md](CREDITS.md).
@@ -302,6 +304,6 @@ Open a ticket on [Discord](https://discord.gg/73w9ZanWyv).
 
 ## 📄 License
 
-To be chosen from the rights held on each model. See [CREDITS.md](CREDITS.md).
+Free to share, modify and use (even commercially) as long as **ma3iich** is credited. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
 
 </details>
