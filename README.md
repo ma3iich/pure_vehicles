@@ -34,12 +34,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-CLIP_BERLINES_FR
+<video src="docs/preview/sedans.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_SUV_FR
+<video src="docs/preview/suv-offroad.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
@@ -50,12 +50,12 @@ CLIP_SUV_FR
   <tr>
     <td>
 
-CLIP_SPORTIVES_FR
+<video src="docs/preview/sports.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_UTILITAIRES_FR
+<video src="docs/preview/vans.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
@@ -66,12 +66,12 @@ CLIP_UTILITAIRES_FR
   <tr>
     <td>
 
-CLIP_MOTOS_FR
+<video src="docs/preview/motorcycles.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_REMORQUES_FR
+<video src="docs/preview/trailers.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
@@ -189,12 +189,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-CLIP_BERLINES_EN
+<video src="docs/preview/sedans.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_SUV_EN
+<video src="docs/preview/suv-offroad.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
@@ -205,12 +205,12 @@ CLIP_SUV_EN
   <tr>
     <td>
 
-CLIP_SPORTIVES_EN
+<video src="docs/preview/sports.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_UTILITAIRES_EN
+<video src="docs/preview/vans.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
@@ -221,12 +221,12 @@ CLIP_UTILITAIRES_EN
   <tr>
     <td>
 
-CLIP_MOTOS_EN
+<video src="docs/preview/motorcycles.mp4" controls muted width="100%"></video>
 
 </td>
     <td>
 
-CLIP_REMORQUES_EN
+<video src="docs/preview/trailers.mp4" controls muted width="100%"></video>
 
 </td>
   </tr>
