@@ -34,12 +34,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="docs/preview/sedans.mp4" controls muted width="100%"></video>
+<a href="docs/preview/sedans.mp4"><img src="docs/preview/sedans.jpg" alt="sedans" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/suv-offroad.mp4" controls muted width="100%"></video>
+<a href="docs/preview/suv-offroad.mp4"><img src="docs/preview/suv-offroad.jpg" alt="suv-offroad" width="100%"></a>
 
 </td>
   </tr>
@@ -50,12 +50,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="docs/preview/sports.mp4" controls muted width="100%"></video>
+<a href="docs/preview/sports.mp4"><img src="docs/preview/sports.jpg" alt="sports" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/vans.mp4" controls muted width="100%"></video>
+<a href="docs/preview/vans.mp4"><img src="docs/preview/vans.jpg" alt="vans" width="100%"></a>
 
 </td>
   </tr>
@@ -66,12 +66,12 @@ Un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou 
   <tr>
     <td>
 
-<video src="docs/preview/motorcycles.mp4" controls muted width="100%"></video>
+<a href="docs/preview/motorcycles.mp4"><img src="docs/preview/motorcycles.jpg" alt="motorcycles" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/trailers.mp4" controls muted width="100%"></video>
+<a href="docs/preview/trailers.mp4"><img src="docs/preview/trailers.jpg" alt="trailers" width="100%"></a>
 
 </td>
   </tr>
@@ -189,12 +189,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="docs/preview/sedans.mp4" controls muted width="100%"></video>
+<a href="docs/preview/sedans.mp4"><img src="docs/preview/sedans.jpg" alt="sedans" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/suv-offroad.mp4" controls muted width="100%"></video>
+<a href="docs/preview/suv-offroad.mp4"><img src="docs/preview/suv-offroad.jpg" alt="suv-offroad" width="100%"></a>
 
 </td>
   </tr>
@@ -205,12 +205,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="docs/preview/sports.mp4" controls muted width="100%"></video>
+<a href="docs/preview/sports.mp4"><img src="docs/preview/sports.jpg" alt="sports" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/vans.mp4" controls muted width="100%"></video>
+<a href="docs/preview/vans.mp4"><img src="docs/preview/vans.jpg" alt="vans" width="100%"></a>
 
 </td>
   </tr>
@@ -221,12 +221,12 @@ One folder, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
   <tr>
     <td>
 
-<video src="docs/preview/motorcycles.mp4" controls muted width="100%"></video>
+<a href="docs/preview/motorcycles.mp4"><img src="docs/preview/motorcycles.jpg" alt="motorcycles" width="100%"></a>
 
 </td>
     <td>
 
-<video src="docs/preview/trailers.mp4" controls muted width="100%"></video>
+<a href="docs/preview/trailers.mp4"><img src="docs/preview/trailers.jpg" alt="trailers" width="100%"></a>
 
 </td>
   </tr>
